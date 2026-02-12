@@ -260,12 +260,15 @@ The **only passing spec** when run with `yarn dev:google` will be the [google sp
 
 ## Playwright Tests
 
-Authentication tests have been ported to Playwright. To run them:
+Playwright tests added on the `bilal-bandic-assessment/playwright-auth-tests` branch.
 
-1. Make sure the app is running (`yarn dev`)
-2. Make sure `.env` file exists with `SEED_DEFAULT_USER_PASSWORD` set
-3. Install Playwright browsers: `npx playwright install`
-4. Run tests: `npx playwright test`
+```bash
+git checkout bilal-bandic-assessment/playwright-auth-tests
+yarn install
+yarn dev
+npx playwright install
+npx playwright test
+```
 
 Other useful commands:
 
