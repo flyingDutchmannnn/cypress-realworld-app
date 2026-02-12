@@ -258,6 +258,24 @@ To start the application with Google, replace the current **src/index.tsx** file
 
 The **only passing spec** when run with `yarn dev:google` will be the [google spec](./cypress/tests/ui-auth-providers/google.spec.ts); all others will fail.
 
+## Playwright Tests
+
+Playwright tests added on the `bilal-bandic-assessment/playwright-auth-tests` branch.
+
+```bash
+git checkout bilal-bandic-assessment/playwright-auth-tests
+yarn install
+yarn dev
+npx playwright install
+npx playwright test
+```
+
+Other useful commands:
+
+- `npx playwright test --headed` - run with visible browser
+- `npx playwright test --ui` - interactive UI mode
+- `npx playwright test -g "test name"` - run specific test
+
 ## License
 
 [![license](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/cypress-io/cypress/blob/master/LICENSE)
